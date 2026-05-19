@@ -1,0 +1,122 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  color: #222;
+}
+
+.container {
+  max-width: 540px;
+  margin: 48px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(36, 62, 86, 0.12);
+}
+
+h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.intro {
+  text-align: center;
+  color: #555;
+}
+
+.game-board {
+  margin-top: 28px;
+}
+
+.status-box {
+  padding: 20px;
+  border: 1px solid #d7dde6;
+  border-radius: 12px;
+  background: #f9fbff;
+}
+
+.word-display {
+  margin: 0 0 16px;
+  font-size: 2rem;
+  letter-spacing: 0.38rem;
+  text-align: center;
+}
+
+.message {
+  margin: 0;
+  text-align: center;
+  color: #333;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.controls label {
+  flex-basis: 100%;
+  text-align: center;
+}
+
+.controls input {
+  width: 80px;
+  padding: 10px;
+  font-size: 1rem;
+  text-align: center;
+  border: 1px solid #c7d0db;
+  border-radius: 10px;
+}
+
+.controls button {
+  padding: 10px 18px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#guess-button {
+  background: #1e88e5;
+  color: white;
+}
+
+#guess-button:hover {
+  background: #1669b8;
+}
+
+.secondary {
+  background: #ffffff;
+  border: 1px solid #c7d0db;
+}
+
+.secondary:hover {
+  background: #f4f6f9;
+}
+
+.info-row {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.info-row p {
+  margin: 0;
+  padding: 14px;
+  background: #f9fbff;
+  border: 1px solid #d7dde6;
+  border-radius: 12px;
+}
+
+@media (max-width: 520px) {
+  .info-row {
+    grid-template-columns: 1fr;
+  }
+  .controls {
+    justify-content: stretch;
+  }
+}

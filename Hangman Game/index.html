@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hangman Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Hangman Game</h1>
+    <p class="intro">Guess the word one letter at a time. You have 6 incorrect guesses.</p>
+
+    <section class="game-board">
+      <div class="status-box">
+        <p id="word-display" class="word-display">_ _ _ _ _</p>
+        <p id="message" class="message">Choose a letter to start.</p>
+      </div>
+
+      <div class="controls">
+        <label for="letter-input">Enter a letter:</label>
+        <input id="letter-input" type="text" maxlength="1" autocomplete="off" />
+        <button id="guess-button">Guess</button>
+        <button id="reset-button" class="secondary">Restart</button>
+      </div>
+
+      <div class="info-row">
+        <p><strong>Incorrect left:</strong> <span id="remaining">6</span></p>
+        <p><strong>Guessed letters:</strong> <span id="guessed">None</span></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
